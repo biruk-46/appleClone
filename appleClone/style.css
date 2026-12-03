@@ -231,3 +231,95 @@ body {
     margin: 0 auto;
     padding: 10px;
 }
+/* Shared Links Styling for Sections 3, 4, and 5 */
+.links-wrapper {
+    padding: 15px 0;
+}
+.links-wrapper ul {
+    list-style: none;
+}
+.links-wrapper ul li {
+    display: inline-block;
+    padding-right: 20px;
+}
+.links-wrapper ul li a {
+    color: #06c;
+    text-decoration: none;
+    font-size: 20px;
+}
+.links-wrapper ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Third Section: iPhone 11 */
+.third-highlight-wrapper {
+    background-image: url("images/iphone11-bg.jpg");
+    height: 580px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 65px 20px;
+}
+.third-highlight-wrapper .title-wraper {
+    font-weight: 600;
+    font-size: 56px;
+}
+.third-highlight-wrapper .description-wrapper {
+    font-size: 26px;
+    padding: 10px 0;
+}
+.third-highlight-wrapper .price-wrapper {
+    color: #86868b;
+    font-size: 0.85em;
+}
+
+/* Fourth Section Left: Watch Series 5 (fixes image path & adds layout) */
+.fourth-heghlight-wrapper .left-side-wrapper {
+    background-image: url("images/watch-series-5.jpg");
+    height: 580px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 48.5%;
+    margin: 1% 0.5% 0% 1%;
+    padding-top: 54px;
+}
+
+/* Fifth Section: Apple TV+ & AirPods Pro */
+.fifth-heghlight-wrapper {
+    display: flex;
+    justify-content: space-between;
+    background: #fff;
+}
+.fifth-heghlight-wrapper .left-side-wrapper {
+    background-image: url("images/apple-tv-background.jpg");
+    height: 580px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 48.5%;
+    margin: 1% 0.5% 0% 1%;
+    padding-top: 54px;
+}
+.fifth-heghlight-wrapper .right-side-wrapper {
+    background-image: url("images/air-pods.jpg");
+    background-color: #000;
+    color: #fff;
+    background-position: bottom;
+    background-size: initial;
+}
+.fifth-heghlight-wrapper .right-side-wrapper .logo-wrapper {
+    font-size: 40px;
+    font-weight: bold;
+}
+.tvshow-logo-wraper {
+    padding: 180px 0 180px;
+}
+.watch-more-wrapper a {
+    text-decoration: none;
+    font-size: 0.85em;
+    color: #06c;
+}
