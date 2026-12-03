@@ -1,30 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.First_section_banner {
+    /* padding: 20px; */
+    background-color: #fafafa;
+    text-align: center;
+}
+
+.First_section_banner img {
+    width: 50%;
+    height: auto;
+}
+
+.inch-16 {
+    font-size: 20px;
+}
+
+.MacBook {
+    font-weight: 700;
+    font-size: 56px;
+}
+
+.about-1 {
+    font-size: 30px;
+}
+
+.learn-more a {
+    font-size: 20px;
+    text-decoration: none;
+    padding: 0 10px;
+    color: rgb(19, 113, 201);
+}
+
+/* Section 2 */
+
+.Second_section_banner {
+    text-align: center;
+    background-image: url("images/iphone11-pro-bg.jpg");
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    min-height: 600px;
+    color: whitesmoke;
+}
+
+.iPhone-11p {
+    padding-top: 50px;
+    font-size: 30px;
+}
+
+.about-2 {
+    font-size: 34px;
+}
+
+.price {
+    font-size: 20px;
+    margin: 10px;
+}
 
 /*Fourth Highlight Section */
 .fourth-heghlight-wrapper {
-	display: flex;
-  -webkit-box-pack: justify;
-  justify-content: space-between;
-  background: #fff;
+    display: flex;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+    background: #fff;
 }
 
 .fourth-heghlight-wrapper .left-side-wrapper {
-	background-image:  url("../images/watch-series-5.jpg"); 
+    background-image: url("../images/watch-series-5.jpg");
 }
+
 .right-side-wrapper {
-	height: 580px;
-	background-position: center;
-	background-repeat: no-repeat;
-	background-size: cover;
-	text-align: center;	
-	width: 48.5%;
-	margin: 1% 1% 0% 0.5%; 
-	padding-top: 54px;
+    height: 580px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 48.5%;
+    margin: 1% 1% 0% 0.5%;
+    padding-top: 54px;
 }
+
 .fourth-heghlight-wrapper .right-side-wrapper {
-	background-image:  url("images/apple-card.jpg"); 
+    background-image: url("images/apple-card.jpg");
 }
+
 .description-wraper {
-	max-width: 430px;
-	margin: 0 auto;
-	padding: 10px; 
+    max-width: 430px;
+    margin: 0 auto;
+    padding: 10px;
 }
